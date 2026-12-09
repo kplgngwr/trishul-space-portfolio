@@ -1,6 +1,6 @@
 import { useState, useCallback, useMemo, type ReactNode, type FormEvent, type ChangeEvent } from 'react';
 import { motion } from 'framer-motion';
-import { Button, ArrowRightIcon, EmailIcon, PhoneIcon, LocationIcon, CheckIcon } from '@/shared/ui';
+import { Button, ArrowRightIcon, EmailIcon, /*PhoneIcon,*/ LocationIcon, CheckIcon } from '@/shared/ui';
 import {
     useReducedMotion,
     EASE_OUT_EXPO,
