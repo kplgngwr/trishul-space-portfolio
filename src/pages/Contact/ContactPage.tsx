@@ -212,7 +212,7 @@ export function ContactPage(): ReactNode {
                             </div>
                         </div>
 
-                        {/* Phone Card */}
+                        {/* Phone Card — mobile number intentionally hidden
                         <div className={styles.infoCard}>
                             <div className={styles.iconWrapper}>
                                 <PhoneIcon size={24} />
@@ -222,9 +222,10 @@ export function ContactPage(): ReactNode {
                                 <a href="tel:+91 79065 58337" className={styles.infoText}>
                                     +91 79065 58337
                                 </a>
-                                {/* <p className={styles.infoHint}> Mon-Fri, 10:00 AM - 6:00 PM IST </p> */}
                             </div>
                         </div>
+                        */}
+
                     </div>
                 </motion.div>
 
